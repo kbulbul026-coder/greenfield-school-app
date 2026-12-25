@@ -19,9 +19,11 @@ An offline-ready, responsive Material 3 Flutter school app featuring a live **St
 - **Target SDK**: API 36 (Android 16)
 - **Signing**: Debug-signed release build for easy direct testing/sideloading
 
-### Install on Android 10
-1. Download `greenfield-school-v1.0.0.apk` from the GitHub **Releases** page.
-2. Open the downloaded file on your Android 10 phone.
+### Download & Install on Android 10
+- **Direct APK Download**: [greenfield-school-v1.0.0.apk](https://github.com/kbulbul026-coder/greenfield-school-app/raw/v1.0.0/apk/greenfield-school-v1.0.0.apk) (49.9 MB)
+
+1. Tap the download link above to save `greenfield-school-v1.0.0.apk` on your Android 10 phone.
+2. Open the downloaded file.
 3. If prompted, enable **Install unknown apps** for your browser/file manager.
 4. Tap **Install**.
 
